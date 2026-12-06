@@ -11,7 +11,7 @@ action (renamed it, blocked it) rather than a static image.
 import os
 
 LINE = (
-    "My Wi-Fi shows full bars, drops my call at 6:47 pm, blames the walls "
+    "My Wi-Fi has full bars, drops my call at 6:47 pm, blames the walls "
     "\u2014 so I renamed it after my ex and blocked it from the family group chat."
 )
 
